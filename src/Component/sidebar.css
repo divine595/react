@@ -61,7 +61,12 @@
 }
 
 .nav-item:last-child {
-  color: #e74c3c;
+  color: #27ae60;
+}
+
+.nav-item:last-child:hover {
+  background-color: #27ae60;
+  color: white;
 }
 
 .overlay {

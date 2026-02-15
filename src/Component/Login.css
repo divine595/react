@@ -46,3 +46,37 @@
 .login-form button:hover {
   background-color: #34495e;
 }
+
+.error-message {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.success-message {
+  background: #d4edda;
+  color: #155724;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.toggle-text {
+  text-align: center;
+  margin-top: 15px;
+  color: #666;
+}
+
+.toggle-text span {
+  color: #2c3e50;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.toggle-text span:hover {
+  text-decoration: underline;
+}

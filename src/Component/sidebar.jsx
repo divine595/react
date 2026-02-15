@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import './sidebar.css';
 
-const Sidebar = ({ onNavigate, username }) => {
+const Sidebar = ({ onNavigate, username, isAdmin }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   const toggleSidebar = () => {
@@ -18,6 +18,7 @@ const Sidebar = ({ onNavigate, username }) => {
     { name: 'About', page: 'about' },
     { name: 'Contact', page: 'contact' },
     { name: 'Team', page: 'team' },
+    ...(isAdmin ? [{ name: 'Admin Dashboard', page: 'admin' }] : []),
     { name: 'Logout', page: 'logout' }
   ];
 
